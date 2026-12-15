@@ -63,10 +63,10 @@ Before running the project locally, make sure you have:
 Create a .env file in the project root with the following variables:
 
 ```env
-DATABASE_URL=postgresql://user:password@localhost:5432/travel_db
-GROQ_API_KEY=your_groq_api_key
-AVIATIONSTACK_API_KEY=your_aviationstack_api_key
-TAVILY_API_KEY=your_tavily_api_key
+DATABASE_URL=your-database-url-here
+GROQ_API_KEY=your-groq-api-key-here
+AVIATIONSTACK_API_KEY=your-aviationstack-api-key-here
+TAVILY_API_KEY=your-tavily-api-key-here
 DEFAULT_ORIGIN_IATA=DAC
 ```
 
@@ -75,7 +75,7 @@ DEFAULT_ORIGIN_IATA=DAC
 0. Get to correct dir
 
 ```bash
-cd C:\Users\farsi\Documents\Generative AI\Deployments\TripMate-AI---A-Multi-Agent-Travel-Planner-with-LangGraph
+cd TripMate-AI---A-Multi-Agent-Travel-Planner-with-LangGraph
 ```
 
 1. Create the Virtual Environment
@@ -95,11 +95,6 @@ conda activate travel
 ```bash
 pip install -r requirements.txt
 ```
- internal
-postgresql://frsilva:t4Kq86FpdzBFJd2AxTcTNnXiNWDFkhmd@dpg-dbllq756e07s7399m1rg-a/agentmemory_zjrz
-
-external
-postgresql://frsilva:t4Kq86FpdzBFJd2AxTcTNnXiNWDFkhmd@dpg-dbllq756e07s7399m1rg-a.frankfurt-postgres.render.com/agentmemory_zjrz
 
 ## Installation
 
